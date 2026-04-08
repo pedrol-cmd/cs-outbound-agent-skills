@@ -1,2 +1,2 @@
 # cs-outbound-agent-skills
-AI Agent Skills para Customer Success Outbound - Sales, Prospecting, Negotiation, CRM Integration
+AI Agent Skills para Comercial Outbound - Sales, Prospecting, Negotiation, CRM Integration
